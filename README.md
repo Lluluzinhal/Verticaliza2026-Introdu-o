@@ -1,0 +1,1 @@
+# Verticaliza2026-Introdu-o
